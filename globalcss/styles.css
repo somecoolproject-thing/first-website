@@ -1,0 +1,16 @@
+/*place link styles in this order link, visited, hover, focus, then active*/
+a:link {
+  color: darkseagreen;
+}
+a:visited {
+  color: burlywood;
+}
+a:focus {
+  color: coral;
+}
+a:hover {
+  color: paleturquoise;
+}
+a:active {
+  color: cornflowerblue;
+}
